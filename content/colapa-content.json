@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T23:56:56Z",
+ "generatedAt": "2026-11-30T23:59:49Z",
  "app": {
   "versionCode": 4,
   "versionName": "1.1.1",
   "apkUrl": "https://colapa43.colapa43.workers.dev/COLAPA43.apk",
   "sha256": "53187988e8e8e915226d46a38dfaaa9f75889f4a15bcf53a29ff56ed0c36942f",
-  "notes": "v1.1.1: el calendario abre en 2027 con pestañas 2027 / 2026, para ver las 24 carreras de una sin scrollear la temporada anterior."
+  "notes": "v1.1.1: el calendario abre en 2027 con pestañas 2027 / 2026, para ver las 24 carreras de una sin scrollear la temporada anterior. En Inicio quedan solo las fotos 2027."
  },
  "calendars": [
   {
@@ -211,33 +211,6 @@
   }
  ],
  "photos": [
-  {
-   "id": "china2026",
-   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/china2026.jpg",
-   "sha256": "d20c4cc0d6e7f50144176b805afb2852181ad2de1934ac4a3ecfdc626c01bfb2",
-   "role": "Colapinto · Clasificación GP de China 2026",
-   "author": "Liauzh",
-   "license": "CC BY 4.0",
-   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Alpine_-_Franco_Colapinto_-_Qualifying.jpg"
-  },
-  {
-   "id": "nl2026_2243",
-   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/nl2026_2243.jpg",
-   "sha256": "557b03b9fbb2b6e44aa2653e67fcd0ee452117d19ed14064816cb0a2ce0765a4",
-   "role": "Colapinto · GP de Países Bajos 2026 (viernes)",
-   "author": "Steffen Prößdorf",
-   "license": "CC BY-SA 4.0",
-   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2243.jpg"
-  },
-  {
-   "id": "nl2026_2939",
-   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/nl2026_2939.jpg",
-   "sha256": "6a91416e23c20b05606beedb8a5c8363e58689668ed5379cc36e25cdd6b4701a",
-   "role": "Colapinto · GP de Países Bajos 2026 (carrera)",
-   "author": "Steffen Prößdorf",
-   "license": "CC BY-SA 4.0",
-   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2939.jpg"
-  },
   {
    "id": "fan_buzo_gucci",
    "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/fan_buzo_gucci.jpg",
