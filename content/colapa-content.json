@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T22:00:35Z",
+ "generatedAt": "2026-11-30T23:56:56Z",
  "app": {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/santorinicholito-netizen/colapa43/releases/latest/download/COLAPA43.apk",
-  "sha256": "ab8d8b444eeb479cbac0c642e714d7eadd9a376ccda0d8b1b8a4ef4a6e02d0f2",
-  "notes": "Temporada 2027: calendario oficial, fotos nuevas y actualizaciones desde la app."
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://colapa43.colapa43.workers.dev/COLAPA43.apk",
+  "sha256": "53187988e8e8e915226d46a38dfaaa9f75889f4a15bcf53a29ff56ed0c36942f",
+  "notes": "v1.1.1: el calendario abre en 2027 con pestañas 2027 / 2026, para ver las 24 carreras de una sin scrollear la temporada anterior."
  },
  "calendars": [
   {
