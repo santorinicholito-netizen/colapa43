@@ -1,0 +1,261 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-11-30T22:00:35Z",
+ "app": {
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/santorinicholito-netizen/colapa43/releases/latest/download/COLAPA43.apk",
+  "sha256": "ab8d8b444eeb479cbac0c642e714d7eadd9a376ccda0d8b1b8a4ef4a6e02d0f2",
+  "notes": "Temporada 2027: calendario oficial, fotos nuevas y actualizaciones desde la app."
+ },
+ "calendars": [
+  {
+   "year": 2027,
+   "source": "FIA / Formula 1 (calendario oficial anunciado el 16/09/2026)",
+   "sourceUrl": "https://www.formula1.com/en/racing/2027",
+   "note": "Fechas oficiales. Los horarios de las sesiones todavía no fueron publicados.",
+   "races": [
+    {
+     "round": 1,
+     "name": "Bahrain Grand Prix",
+     "location": "Bahrain",
+     "startDate": "2027-03-12",
+     "endDate": "2027-03-14",
+     "sprint": true
+    },
+    {
+     "round": 2,
+     "name": "Saudi Arabian Grand Prix",
+     "location": "Saudi Arabia",
+     "startDate": "2027-03-19",
+     "endDate": "2027-03-21",
+     "sprint": false
+    },
+    {
+     "round": 3,
+     "name": "Australian Grand Prix",
+     "location": "Australia",
+     "startDate": "2027-04-02",
+     "endDate": "2027-04-04",
+     "sprint": true
+    },
+    {
+     "round": 4,
+     "name": "Japanese Grand Prix",
+     "location": "Japan",
+     "startDate": "2027-04-09",
+     "endDate": "2027-04-11",
+     "sprint": true
+    },
+    {
+     "round": 5,
+     "name": "Chinese Grand Prix",
+     "location": "China",
+     "startDate": "2027-04-16",
+     "endDate": "2027-04-18",
+     "sprint": false
+    },
+    {
+     "round": 6,
+     "name": "Miami Grand Prix",
+     "location": "Miami · USA",
+     "startDate": "2027-04-30",
+     "endDate": "2027-05-02",
+     "sprint": false
+    },
+    {
+     "round": 7,
+     "name": "Canadian Grand Prix",
+     "location": "Canada",
+     "startDate": "2027-05-21",
+     "endDate": "2027-05-23",
+     "sprint": true
+    },
+    {
+     "round": 8,
+     "name": "Monaco Grand Prix",
+     "location": "Monaco",
+     "startDate": "2027-06-04",
+     "endDate": "2027-06-06",
+     "sprint": true
+    },
+    {
+     "round": 9,
+     "name": "Portuguese Grand Prix",
+     "location": "Portugal",
+     "startDate": "2027-06-18",
+     "endDate": "2027-06-20",
+     "sprint": false
+    },
+    {
+     "round": 10,
+     "name": "British Grand Prix",
+     "location": "Great Britain",
+     "startDate": "2027-07-02",
+     "endDate": "2027-07-04",
+     "sprint": true
+    },
+    {
+     "round": 11,
+     "name": "Austrian Grand Prix",
+     "location": "Austria",
+     "startDate": "2027-07-09",
+     "endDate": "2027-07-11",
+     "sprint": false
+    },
+    {
+     "round": 12,
+     "name": "Belgian Grand Prix",
+     "location": "Belgium",
+     "startDate": "2027-07-23",
+     "endDate": "2027-07-25",
+     "sprint": false
+    },
+    {
+     "round": 13,
+     "name": "Hungarian Grand Prix",
+     "location": "Hungary",
+     "startDate": "2027-07-30",
+     "endDate": "2027-08-01",
+     "sprint": false
+    },
+    {
+     "round": 14,
+     "name": "Italian Grand Prix",
+     "location": "Italy",
+     "startDate": "2027-09-03",
+     "endDate": "2027-09-05",
+     "sprint": true
+    },
+    {
+     "round": 15,
+     "name": "Spanish Grand Prix",
+     "location": "Spain",
+     "startDate": "2027-09-10",
+     "endDate": "2027-09-12",
+     "sprint": false
+    },
+    {
+     "round": 16,
+     "name": "Azerbaijan Grand Prix",
+     "location": "Azerbaijan",
+     "startDate": "2027-09-24",
+     "endDate": "2027-09-26",
+     "sprint": false
+    },
+    {
+     "round": 17,
+     "name": "Turkish Grand Prix",
+     "location": "Türkiye",
+     "startDate": "2027-10-01",
+     "endDate": "2027-10-03",
+     "sprint": false
+    },
+    {
+     "round": 18,
+     "name": "Singapore Grand Prix",
+     "location": "Singapore",
+     "startDate": "2027-10-08",
+     "endDate": "2027-10-10",
+     "sprint": false
+    },
+    {
+     "round": 19,
+     "name": "United States Grand Prix",
+     "location": "United States",
+     "startDate": "2027-10-22",
+     "endDate": "2027-10-24",
+     "sprint": false
+    },
+    {
+     "round": 20,
+     "name": "Mexico City Grand Prix",
+     "location": "Mexico",
+     "startDate": "2027-10-29",
+     "endDate": "2027-10-31",
+     "sprint": false
+    },
+    {
+     "round": 21,
+     "name": "São Paulo Grand Prix",
+     "location": "Brazil",
+     "startDate": "2027-11-05",
+     "endDate": "2027-11-07",
+     "sprint": true
+    },
+    {
+     "round": 22,
+     "name": "Las Vegas Grand Prix",
+     "location": "Las Vegas · USA",
+     "startDate": "2027-11-18",
+     "endDate": "2027-11-20",
+     "sprint": false
+    },
+    {
+     "round": 23,
+     "name": "Qatar Grand Prix",
+     "location": "Qatar",
+     "startDate": "2027-12-03",
+     "endDate": "2027-12-05",
+     "sprint": true
+    },
+    {
+     "round": 24,
+     "name": "Abu Dhabi Grand Prix",
+     "location": "Abu Dhabi",
+     "startDate": "2027-12-10",
+     "endDate": "2027-12-12",
+     "sprint": true
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "id": "china2026",
+   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/china2026.jpg",
+   "sha256": "d20c4cc0d6e7f50144176b805afb2852181ad2de1934ac4a3ecfdc626c01bfb2",
+   "role": "Colapinto · Clasificación GP de China 2026",
+   "author": "Liauzh",
+   "license": "CC BY 4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Alpine_-_Franco_Colapinto_-_Qualifying.jpg"
+  },
+  {
+   "id": "nl2026_2243",
+   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/nl2026_2243.jpg",
+   "sha256": "557b03b9fbb2b6e44aa2653e67fcd0ee452117d19ed14064816cb0a2ce0765a4",
+   "role": "Colapinto · GP de Países Bajos 2026 (viernes)",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2243.jpg"
+  },
+  {
+   "id": "nl2026_2939",
+   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/nl2026_2939.jpg",
+   "sha256": "6a91416e23c20b05606beedb8a5c8363e58689668ed5379cc36e25cdd6b4701a",
+   "role": "Colapinto · GP de Países Bajos 2026 (carrera)",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2939.jpg"
+  },
+  {
+   "id": "fan_buzo_gucci",
+   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/fan_buzo_gucci.jpg",
+   "sha256": "35957fab36ce7e52d6c691c7fce7f54cc2d32f7ca9716141b480e2a6b6c21e69",
+   "role": "Buzo 2027 con Gucci · diseño no oficial, puede cambiar",
+   "slot": "suit",
+   "caption": "Imagen: Instagram (autor no identificado)"
+  },
+  {
+   "id": "fan_auto_gucci",
+   "url": "https://raw.githubusercontent.com/santorinicholito-netizen/colapa43/main/content/photos/fan_auto_gucci.jpg",
+   "sha256": "28ec178e1b2d8c3510fd861c23174ff3924bf298b1940aa5d7a92bff15e33408",
+   "role": "Decoración 2027 con Gucci · diseño no oficial, puede cambiar",
+   "slot": "car",
+   "caption": "Imagen: Instagram (autor no identificado)"
+  }
+ ],
+ "notices": [
+  "2027: Colapinto sigue en Alpine junto a Gasly (anuncio oficial del 27/08/2026). Desde 2027 el equipo corre como Gucci Racing Alpine F1 Team."
+ ]
+}
